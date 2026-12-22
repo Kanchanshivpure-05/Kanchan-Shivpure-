@@ -9,7 +9,7 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** CSE & DS
 - **Academic Year:** 2026-2027
-- **GitHub:** https://github.com/vidyanalavade09/PPS-Self-Learning-/tree/main
+- **GitHub:** https://github.com/Kanchanshivpure-05/Kanchan-Shivpure-/edit/main/README.md
 ## 📂 Repository Structure
 - `assignment1_a.c`- Syntax error fix (missing ; and &)
 - `assignment1_b.c`- Logical error fix (= vs >=)
